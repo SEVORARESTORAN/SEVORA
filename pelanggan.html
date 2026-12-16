@@ -360,14 +360,14 @@ footer .logo{justify-content:center;margin-bottom:6px}
 // PENGATURAN DISKON  (edit bagian ini saja kalau diskon berubah)
 // ==========================================================
 const DISKON = {
-    aktif: false,             // true = diskon berlaku, false = diskon mati
+    aktif: true,             // true = diskon berlaku, false = diskon mati
     nama: "Promo SEVORA",     // nama diskon yang tampil ke pelanggan
     jenis: "persen",          // "persen" (potong %) atau "rupiah" (potong nominal)
     nilai: 10,                // 10 = diskon 10% (jika persen) atau Rp10.000 (jika rupiah)
     minimalBelanja: 0,        // minimal belanja agar dapat diskon, 0 = tanpa minimal
-    maksimalPotongan: 0,      // batas potongan untuk jenis persen, 0 = tanpa batas
-    mulai: "",                // tanggal mulai, contoh "2026-12-20", kosong = langsung berlaku
-    sampai: ""                // tanggal berakhir, contoh "2026-12-31", kosong = tanpa batas
+    maksimalPotongan: 100000,      // batas potongan untuk jenis persen, 0 = tanpa batas
+    mulai: "2026-12-16",                // tanggal mulai, contoh "2026-12-20", kosong = langsung berlaku
+    sampai: "2026-12-17"                // tanggal berakhir, contoh "2026-12-31", kosong = tanpa batas
 };
 // ==========================================================
 
